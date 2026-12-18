@@ -308,7 +308,9 @@ main {
   font-weight: 700;
   letter-spacing: 0.5px;
 }
-
+.card-price--free {
+  color: #45e889;
+}
 .card-more {
   font-size: 13px;
   letter-spacing: 0.5px;
@@ -696,6 +698,12 @@ footer {
     width: 26px;
     height: 26px;
   }
+  .btn-download {
+    width: 100%;
+    max-width: 280px;
+    padding: 14px 20px;
+    font-size: 15px;
+  }
 }
 
 /* ============================================================
@@ -724,4 +732,38 @@ footer {
     padding: 12px 18px;
     font-size: 14px;
   }
+}
+
+.free-block {
+  text-align: center;
+  margin: 24px 0 16px;
+}
+
+.btn-download {
+  display: inline-block;
+  padding: 14px 36px;
+  background: linear-gradient(135deg, #80ffb5, #888efa);
+  color: #fff;
+  border: none;
+  border-radius: 40px;
+  text-decoration: none;
+  font-family: 'Alata', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-align: center;
+  box-shadow: 0 6px 14px rgba(52, 152, 219, 0.35);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.btn-download:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(52, 152, 219, 0.45);
+  opacity: 0.95;
+}
+.page-free .product h1::after {
+  background: linear-gradient(135deg, #80ffb5, #888efa);
 }
